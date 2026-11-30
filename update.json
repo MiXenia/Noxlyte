@@ -1,0 +1,10 @@
+{
+    "homepage": "https://github.com/MiXenia/Noxlyte/releases",
+    "1.21.1": {
+        "1.21.1-1.1.0" : "Initial port to Neoforge 1.21.1 plus new Scintilla Bottles and features."
+    },
+    "promos": {
+        "1.21.1-latest": "1.21.1-1.1.0",
+        "1.21.1-recommended": "1.21.1-1.1.0"
+    }
+}

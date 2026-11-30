@@ -1,25 +1,27 @@
+# Noxlyte: Scintilla
 
-Installation information
-=======
-
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
-
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
-
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
-
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
-
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+> Salutations,
+> 
+> We're sending over some gifts from here in Noxlyte to where you are in Minecraft! You should find them attached to this letter. We can't send everything all at once, so for now you'll just have to make do with only the first one. It's Scintilla! Scintilla is an icy cold sweet treat from Harlequin, a small town in the always-snowing Scintillant Rime region of the Canvas of Wyyv.
+> 
+> The weave of Noxlyte is a little different than Minecraft and other worlds you're probably used to by now, snow there is made of glitter and glass, and Scintilla is a treat made of it. Don't worry though, eating some in Minecraft won't harm you! In fact, with the right mix-ins, it may become the best food available to you with time! We've made sure to send enough for you to do the same thing many people in Harlequin love doing: customizing your own Scintilla bottle and carrying it around with you! Get started by smashing any stained glass block with a brick!
+> 
+> ![A screenshot of the advancements menu of this minecraft mod. The background is based on pink concrete powder, and this features the second node in Noxlyte's advancement tree. An advancement named "Rime without Reason" (a pun on the similar sound between R-i-m-e and R-h-y-m-e). The description text of the advancement says in green text: "Smash any placed stained glass block with a brick to obtain Shatterglass."](https://media.forgecdn.net/attachments/description/null/description_911c4bdd-05be-4842-8f08-f7200e5ac3aa.png)
+> 
+> From there, work up the tiers bit by bit, using the stonecutter on certain harder-to-find materials to get dusts that can upgrade your bottle's capacity and the nutrition and saturation of the Scintilla it contains! Keep improving your Scintilla until you reach the pinnacle:
+> 
+> ![Another image of the advancements page of Noxlyte, showing that the previous advancement leads to one more advancemebt before splitting into four branches, one of which is an unobtained chain of 1 (both of the previous two featuring pictures of Scintilla Bottles), two are obtained chains of 4 featuring pictures of various dusts. The last branch has many sub branches. After one node with a picture of dust, it splits into two, with one path having a single node featuring a scintilla bottle, and the other path having more nodes after. After two more dust nodes, the path splits into a single scintilla bottle node and then another dust node again. after two more dust nodes, the path splits once more, but this time featuring two bottle icons and not progressing further. One of these two is selected, revealing its name, which is simply "Tomorrow, Tomorrow". it is a challenge advancement with the purple description text "Fully Upgrade your Scintilla".](https://media.forgecdn.net/attachments/description/null/description_af8c55d4-513b-4bc0-8955-46d60a4c4dd3.png)
+> 
+> Customization is pretty extensive! Aside from the color of stained glass you choose to start with, there's a lot of bottle shapes to choose from, as well:
+> 
+> ![An image that shows all the available Scintilla Bottle shapes and tiers in Noxlyte. There's 5 tiers with 11 bottle shapes each. In order from left to right, top to bottom, it is sorted by tier. Tier 1 resembles Minecraft's vanilla bottle in colors. The bottles in order are: A lightbulb-themed bottle, a slightly diamond-shaped bottle, a pair of thin bottles that are diagonal, a wide triangular bottle with a curved bottom that shares a silhouette with the icon for redstone dust, a heart shaped bottle, a bottle with a hole that goes through the middle without spilling, a jar shaped bottle, four tiny bottles in one item, a star shaped bottle, a bottle that resembles the bottles in vanilla minecraft but is slightly bigger, and a vial shaped bottle. After this, the bottles repeat in the same order but with different colors. The next set are green bottles, as if made of emeralds, with red corks that are roughly the same color as rubies. The next bottles have the green-with-a-bit-of-blue color of ender pearls and their corks are bone-colored. The next set share colors with eyes of ender, and their corks share colors with blaze powder. Next are purple bottles with vibrant red corks that are colored similarly to end crystals. The final set of bottles actually have a gradient to them, where the bottom is a purpur purple color, and the top is a blaze-rod orange. The corks of the final bottle are the pink, white, and blue of trans flag colors.](https://media.forgecdn.net/attachments/description/null/description_2cab4537-8bd3-490d-99b5-4e67dfc79733.png)
+> 
+> You can also downgrade the tier of your bottle or mix-ins without lowering the stats by using a glamour system we put together that only asks you throw a dye into the crafting grid with your scintilla and the bottle or dust you want to use!
+> 
+> Here's some examples of some completed Scintilla bottles that you can make (or grab right from the creative menu!)  
+> ![A set of 9 completed Scintilla bottles, full of Scintilla. From the left: The first is the glass bottle that is slightly larger than vanilla, in the same colors as the vanilla glass bottle. it's full of whatever Scintilla is, and in this case it's blue at the top and white at the bottom. The next bottle is an emerald and ruby bottle shaped like redstone dust. inside it is dark purple at the top, diamond blue on the bottom left, and amethyst purple on the bottom right. Next is an ender pearl and bone jar-shaped bottle, and inside it's dark brown at the top, light grey on the left, and golden on the right. The next bottle is an eye of ender bottle shaped with a hole in it, inside it's grey at the top with sculk-like colors at the bottom. Next is a star-shaped end crystal colored bottle, and inside it's lime green at the top and white and diamond blue at the very bottom. Next is the bottle that is also the current icon for this mod, it's heart shaped and made of the gradient purpur and blaze color with the trans flag cap, and inside of it at the top is a pink color with white on the bottom left and diamond blue on the bottom right. Next is another vanilla-colored bottle shaped like a lightbulb, and the inside appears to be orange at the top and glowstone dust at the bottom. Next is the four tiny bottles made of end crystal colors again, and it appears to be full of material that is also made of end crystal. Lastly are the pair of diagonal vials in the gradient color and trans flag cork colors (though the left cork is the pastel blue and the right cork is the pastel pink), and this one has the colors split between bottles: the left bottle with the blue cap has white at the top and diamond blue at the bottom, and the right one with the pink cap is white at the top with redstone color at the bottom.](https://media.forgecdn.net/attachments/description/null/description_51139590-e9ba-4cfd-89ee-9e66d6726da7.png)
+> 
+> Happy eating, and good luck with all the mining and crafting!
+> 
+> _With love,_  
+> **_Noxlyte_**
